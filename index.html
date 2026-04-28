@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧋 Veluna Tea</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar section-container">
+            <a href="#" class="nav-logo">
+                <h2 class="logo-text">🧋 Veluna Tea</h2>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#order" class="nav-link">Order</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero-container" id="home">  
+            <div class="section-container hero-content">
+                <div class="hero-details">
+                    <h2 class="title">Sweet Sips</h2>
+                    <h3 class="subtitle">Treat yourself to something cozy</h3>
+                    <p class="description">
+                        Discover our creamy milk teas, fruity blends, and chewy pearls made to brighten your day 💕
+                    </p>
+
+                    <div class="buttons">
+                        <a href="#menu" class="button">Order Now</a>
+                        <a href="#contact" class="button">Contact Us</a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <img src="img/MilkTea-Logo.jpg" alt="Food Image">
+                </div>
+            </div>
+        </section>
+
+        <!-- MENU -->
+        <section class="menu-section" id="menu">
+            <h2 class="section-title">Our Menu</h2>
+
+            <div class="menu">
+                <!-- CLASSIC -->
+                <div class="item">
+                    <img class="item-image" src="img/MilkTea-Logo.jpg" alt="">
+                    <h2>Pearl Milk Tea</h2>
+                    <p>₱75</p>
+                    <button class="button" onclick="addToOrder('Pearl Milk Tea', 75)">Add</button>
+                </div>
+
+                <div class="item">
+                    <img class="item-image" src="img/MilkTea-Logo.jpg" alt="">
+                    <h2>Okinawa Milk Tea</h2>
+                    <p>₱85</p>
+                    <button class="button" onclick="addToOrder('Okinawa Milk Tea', 85)">Add</button>
+                </div>
+
+                <div class="item">
+                    <img class="item-image" src="img/hokkaido.jpg" alt="">
+                    <h2>Hokkaido Milk Tea</h2>
+                    <p>₱85</p>
+                    <button class="button" onclick="addToOrder('Hokkaido Milk Tea', 85)">Add</button>
+                </div>
+
+                <div class="item">
+                    <img class="item-image" src="img/wintermelon.jpg" alt="">
+                    <h2>Wintermelon Milk Tea</h2>
+                    <p>₱80</p>
+                    <button class="button" onclick="addToOrder('Wintermelon Milk Tea', 80)">Add</button>
+                </div>
+
+                <div class="item">
+                    <img class="item-image" src="img/assam.jpg" alt="">
+                    <h2>Assam Milk Tea</h2>
+                    <p>₱75</p>
+                    <button class="button" onclick="addToOrder('Assam Milk Tea', 75)">Add</button>
+                </div>
+
+                <!-- PREMIUM -->
+                <div class="item">
+                    <img class="item-image" src="img/cheesecake.jpg" alt="">
+                    <h2>Cheesecake Milk Tea</h2>
+                    <p>₱100</p>
+                    <button class="button" onclick="addToOrder('Cheesecake Milk Tea', 100)">Add</button>
+                </div>
+
+                <div class="item">
+                    <img class="item-image" src="img/cream-cheese.jpg" alt="">
+                    <h2>Cream Cheese Milk Tea</h2>
+                    <p>₱105</p>
+                    <button class="button" onclick="addToOrder('Cream Cheese Milk Tea', 105)">Add</button>
+                </div>
+
+                <div class="item">
+                    <img class="item-image" src="img/wintermelon-cc.jpg" alt="">
+                    <h2>Wintermelon Cream Cheese</h2>
+                    <p>₱95</p>
+                    <button class="button" onclick="addToOrder('Wintermelon Cream Cheese', 95)">Add</button>
+                </div>
+
+                <!-- FLAVORED -->
+                <div class="item">
+                    <img class="item-image" src="img/matcha.jpg" alt="">
+                    <h2>Matcha Milk Tea</h2>
+                    <p>₱95</p>
+                    <button class="button" onclick="addToOrder('Matcha Milk Tea', 95)">Add</button>
+                </div>
+
+                <div class="item">
+                    <img class="item-image" src="img/chocolate.jpg" alt="">
+                    <h2>Chocolate Milk Tea</h2>
+                    <p>₱90</p>
+                    <button class="button" onclick="addToOrder('Chocolate Milk Tea', 90)">Add</button>
+                </div>
+
+                <div class="item">
+                    <img class="item-image" src="img/taro.jpg" alt="">
+                    <h2>Taro Milk Tea</h2>
+                    <p>₱90</p>
+                    <button class="button" onclick="addToOrder('Taro Milk Tea', 90)">Add</button>
+                </div>
+
+                <div class="item">
+                    <img class="item-image" src="img/oreo.jpg" alt="">
+                    <h2>Cookies & Cream Milk Tea</h2>
+                    <p>₱100</p>
+                    <button class="button" onclick="addToOrder('Cookies & Cream Milk Tea', 100)">Add</button>
+                </div>
+
+                <!-- FRUIT TEA -->
+                <div class="item">
+                    <img class="item-image" src="img/mango.jpg" alt="">
+                    <h2>Mango Fruit Tea</h2>
+                    <p>₱80</p>
+                    <button class="button" onclick="addToOrder('Mango Fruit Tea', 80)">Add</button>
+                </div>
+
+                <div class="item">
+                    <img class="item-image" src="img/strawberry.jpg" alt="">
+                    <h2>Strawberry Fruit Tea</h2>
+                    <p>₱80</p>
+                    <button class="button" onclick="addToOrder('Strawberry Fruit Tea', 80)">Add</button>
+                </div>
+
+                <div class="item">
+                    <img class="item-image" src="img/passion.jpg" alt="">
+                    <h2>Passion Fruit Tea</h2>
+                    <p>₱85</p>
+                    <button class="button" onclick="addToOrder('Passion Fruit Tea', 85)">Add</button>
+                </div>
+
+                <div class="item">
+                    <img class="item-image" src="img/yakult-lemon.jpg" alt="">
+                    <h2>Lemon Yakult Tea</h2>
+                    <p>₱90</p>
+                    <button class="button" onclick="addToOrder('Lemon Yakult Tea', 90)">Add</button>
+                </div>
+
+                <!-- SIGNATURE -->
+                <div class="item">
+                    <img class="item-image" src="img/brown-sugar.jpg" alt="">
+                    <h2>Brown Sugar Milk Tea</h2>
+                    <p>₱110</p>
+                    <button class="button" onclick="addToOrder('Brown Sugar Milk Tea', 110)">Add</button>
+                </div>
+
+                <div class="item">
+                    <img class="item-image" src="img/fresh-milk.jpg" alt="">
+                    <h2>Brown Sugar Fresh Milk</h2>
+                    <p>₱120</p>
+                    <button class="button" onclick="addToOrder('Brown Sugar Fresh Milk', 120)">Add</button>
+                </div>
+
+                <div class="item">
+                    <img class="item-image" src="img/yakult-mt.jpg" alt="">
+                    <h2>Yakult Milk Tea</h2>
+                    <p>₱95</p>
+                    <button class="button" onclick="addToOrder('Yakult Milk Tea', 95)">Add</button>
+                </div>
+
+                <div class="item">
+                    <img class="item-image" src="img/coffee.jpg" alt="">
+                    <h2>Coffee Milk Tea</h2>
+                    <p>₱95</p>
+                    <button class="button" onclick="addToOrder('Coffee Milk Tea', 95)">Add</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ORDER -->
+        <section class="menu-section" id="order">
+            <div class="order-box">
+                <h2>Your Order</h2>
+                <ul id="orderList"></ul>
+                <h3>Total: $<span id="total">0</span></h3>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about-section" id="about">
+            <div class="section-container">
+                <h2 class="section-title">About Us</h2>
+                <p class="about-text">
+                    We serve cute and delicious milk tea made with love in every cup 🧋💖
+                </p>
+                <p class="about-text">
+                    From classic pearls to sweet brown sugar blends, every sip is made to brighten your day ✨
+                </p>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact-section" id="contact">
+            <div class="section-container">
+                <h2 class="section-title">Contact Us</h2>
+
+                <p>📍 Diliman, Quezon City</p>
+                <p>📞 +63 943 345 6789</p>
+                <p>📧 VelunaTea@example.com</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 Veluna Tea MilkTea Menu</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
